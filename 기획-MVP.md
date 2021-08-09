@@ -12,3 +12,6 @@
 
 ### 예외의 경우
 - 저런 상황에도 불구하고 규칙 상관없이 그냥 넣어야하는 경우도 있을거다.
+
+### 화면 기획
+![image](https://user-images.githubusercontent.com/19217576/128726535-4098a5d5-399a-4fd3-a8ce-62500ce707f6.png)
